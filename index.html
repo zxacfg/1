@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11131a" />
+    <title>计算器</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="calculator" aria-label="计算器">
+      <header class="topbar">
+        <span class="brand-mark" aria-hidden="true">＋</span>
+        <span>计算器</span>
+        <span class="mode">标准</span>
+      </header>
+
+      <section class="display" aria-live="polite" aria-atomic="true">
+        <div class="expression" id="expression"></div>
+        <output class="result" id="result" aria-label="当前数值">0</output>
+      </section>
+
+      <section class="keypad" aria-label="计算器按键">
+        <button class="key key-utility" data-action="clear" aria-label="清除">AC</button>
+        <button class="key key-utility" data-action="sign" aria-label="正负切换">+/−</button>
+        <button class="key key-utility" data-action="percent" aria-label="百分比">%</button>
+        <button class="key key-operator" data-operator="÷" aria-label="除以">÷</button>
+
+        <button class="key" data-number="7">7</button>
+        <button class="key" data-number="8">8</button>
+        <button class="key" data-number="9">9</button>
+        <button class="key key-operator" data-operator="×" aria-label="乘以">×</button>
+
+        <button class="key" data-number="4">4</button>
+        <button class="key" data-number="5">5</button>
+        <button class="key" data-number="6">6</button>
+        <button class="key key-operator" data-operator="−" aria-label="减去">−</button>
+
+        <button class="key" data-number="1">1</button>
+        <button class="key" data-number="2">2</button>
+        <button class="key" data-number="3">3</button>
+        <button class="key key-operator" data-operator="+" aria-label="加上">+</button>
+
+        <button class="key key-zero" data-number="0">0</button>
+        <button class="key" data-action="decimal" aria-label="小数点">.</button>
+        <button class="key key-equals" data-action="equals" aria-label="等于">=</button>
+      </section>
+      <footer>支持键盘输入 · ⌫ 退格 · Esc 清除</footer>
+    </main>
+  </body>
+</html>
